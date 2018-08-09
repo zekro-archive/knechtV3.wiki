@@ -53,7 +53,7 @@
 | --------- | --------- |
 | Permission | 5 |
 | Group | ADMIN |
-| Aliases | bammember |
+| Aliases | banmember |
 
 **Usage**
 
