@@ -34,6 +34,7 @@
 
 - [kick](#kick)
 - [link](#link)
+- [mute](#mute)
 - [reloaddev](#reloaddev)
 - [report](#report)
 - [tag](#tag)
@@ -330,6 +331,25 @@ kick <member resolvable> <reason>
 
 ```php
 link <bot resolvable> <user resolvable>
+```
+
+
+### mute
+
+> Mute someone with a reason optionally for a given time
+
+| | |
+| --------- | --------- |
+| Permission | 4 |
+| Group | STAFF |
+| Aliases | mutemember |
+
+**Usage**
+
+```php
+!mute <member resolvable> [<time 10m, 5h, 3d...>] <reason>
+!mute <member resolvable> - to unmute
+!mute list
 ```
 
 
