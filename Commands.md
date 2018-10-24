@@ -25,6 +25,7 @@
 - [bug](#bug)
 - [dev](#dev)
 - [exec](#exec)
+- [info](#info)
 - [invite](#invite)
 - [notify](#notify)
 - [org](#org)
@@ -225,6 +226,23 @@ dev <role1> <role2>
 
 ```php
 exec -l <language> <code>
+```
+
+
+### info
+
+> Get information about Knecht V3
+
+| | |
+| --------- | --------- |
+| Permission | 0 |
+| Group | MISC |
+| Aliases | about, credits |
+
+**Usage**
+
+```php
+info
 ```
 
 
