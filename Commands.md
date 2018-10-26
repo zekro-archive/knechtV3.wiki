@@ -30,6 +30,7 @@
 - [notify](#notify)
 - [org](#org)
 - [prefix](#prefix)
+- [topic](#topic)
 
 ### STAFF
 
@@ -312,6 +313,24 @@ org <github username / URL>
 ```php
 prefix list
 prefix <botID> <prefix>
+```
+
+
+### topic
+
+> Create or manage a topic channel
+
+| | |
+| --------- | --------- |
+| Permission | 0 |
+| Group | MISC |
+| Aliases | forum, theme, channel, chan |
+
+**Usage**
+
+```php
+topic <name>
+topic delete
 ```
 
 
