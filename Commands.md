@@ -36,6 +36,7 @@
 
 - [kick](#kick)
 - [link](#link)
+- [ment](#ment)
 - [mute](#mute)
 - [reloaddev](#reloaddev)
 - [report](#report)
@@ -368,6 +369,24 @@ kick <member resolvable> <reason>
 
 ```php
 link <bot resolvable> <user resolvable>
+```
+
+
+### ment
+
+> Manage mentionable roles
+
+| | |
+| --------- | --------- |
+| Permission | 4 |
+| Group | STAFF |
+| Aliases | mention, pingtoggle, pt |
+
+**Usage**
+
+```php
+!ment
+!ment <roleResolvable>
 ```
 
 
