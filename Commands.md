@@ -313,7 +313,8 @@ prefix <botID> <prefix>
 
 ```php
 topic <name>
-topic delete
+topic hide
+topic delete (<name>)
 ```
 
 
