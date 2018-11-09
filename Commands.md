@@ -17,7 +17,7 @@
 
 ### DEBUG
 
-- [test](#test)
+- [thiscmdwillfuckupeverythingpleaseonlyuseifyoureallyknowwhatyouaredoing](#thiscmdwillfuckupeverythingpleaseonlyuseifyoureallyknowwhatyouaredoing)
 
 ### MISC
 
@@ -38,7 +38,6 @@
 - [link](#link)
 - [ment](#ment)
 - [mute](#mute)
-- [reloaddev](#reloaddev)
 - [report](#report)
 - [tag](#tag)
 
@@ -142,7 +141,7 @@ apitoken <bot resolvable>
 
 ## DEBUG
 
-### test
+### thiscmdwillfuckupeverythingpleaseonlyuseifyoureallyknowwhatyouaredoing
 
 > Only for testing purposes
 
@@ -406,23 +405,6 @@ link <bot resolvable> <user resolvable>
 !mute <member resolvable> [<time (\d{1,}[smhtw])>] <reason>
 !mute <member resolvable> - to unmute
 !mute list
-```
-
-
-### reloaddev
-
-> Create role + channel for new dev role or delete if removed
-
-| | |
-| --------- | --------- |
-| Permission | 4 |
-| Group | STAFF |
-| Aliases | reloaddevroles, refreshdev |
-
-**Usage**
-
-```php
-no help
 ```
 
 
