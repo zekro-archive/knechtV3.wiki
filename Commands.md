@@ -6,7 +6,6 @@
 
 ### ADMIN
 
-- [ban](#ban)
 - [eval](#eval)
 - [game](#game)
 - [restart](#restart)
@@ -34,6 +33,7 @@
 
 ### STAFF
 
+- [ban](#ban)
 - [kick](#kick)
 - [link](#link)
 - [ment](#ment)
@@ -47,23 +47,6 @@
 # Commands index
 
 ## ADMIN
-
-### ban
-
-> ban someone from the guild with entry in DB + kerbholz channel
-
-| | |
-| --------- | --------- |
-| Permission | 5 |
-| Group | ADMIN |
-| Aliases | banmember |
-
-**Usage**
-
-```php
-ban <member resolvable> <reason>
-```
-
 
 ### eval
 
@@ -336,6 +319,23 @@ topic delete
 
 
 ## STAFF
+
+### ban
+
+> ban someone from the guild with entry in DB + kerbholz channel
+
+| | |
+| --------- | --------- |
+| Permission | 4 |
+| Group | STAFF |
+| Aliases | banmember |
+
+**Usage**
+
+```php
+ban <member resolvable> <reason>
+```
+
 
 ### kick
 
