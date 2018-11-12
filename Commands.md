@@ -6,7 +6,6 @@
 
 ### ADMIN
 
-- [ban](#ban)
 - [eval](#eval)
 - [game](#game)
 - [restart](#restart)
@@ -34,10 +33,11 @@
 
 ### STAFF
 
+- [ban](#ban)
 - [kick](#kick)
 - [link](#link)
+- [ment](#ment)
 - [mute](#mute)
-- [reloaddev](#reloaddev)
 - [report](#report)
 - [tag](#tag)
 
@@ -47,23 +47,6 @@
 # Commands index
 
 ## ADMIN
-
-### ban
-
-> ban someone from the guild with entry in DB + kerbholz channel
-
-| | |
-| --------- | --------- |
-| Permission | 5 |
-| Group | ADMIN |
-| Aliases | banmember |
-
-**Usage**
-
-```php
-ban <member resolvable> <reason>
-```
-
 
 ### eval
 
@@ -330,12 +313,30 @@ prefix <botID> <prefix>
 
 ```php
 topic <name>
-topic delete
+topic hide
+topic delete (<name>)
 ```
 
 
 
 ## STAFF
+
+### ban
+
+> ban someone from the guild with entry in DB + kerbholz channel
+
+| | |
+| --------- | --------- |
+| Permission | 4 |
+| Group | STAFF |
+| Aliases | banmember |
+
+**Usage**
+
+```php
+ban <member resolvable> <reason>
+```
+
 
 ### kick
 
@@ -371,6 +372,24 @@ link <bot resolvable> <user resolvable>
 ```
 
 
+### ment
+
+> Manage mentionable roles
+
+| | |
+| --------- | --------- |
+| Permission | 4 |
+| Group | STAFF |
+| Aliases | mention, pingtoggle, pt |
+
+**Usage**
+
+```php
+!ment
+!ment <roleResolvable>
+```
+
+
 ### mute
 
 > Mute someone with a reason optionally for a given time
@@ -387,23 +406,6 @@ link <bot resolvable> <user resolvable>
 !mute <member resolvable> [<time (\d{1,}[smhtw])>] <reason>
 !mute <member resolvable> - to unmute
 !mute list
-```
-
-
-### reloaddev
-
-> Create role + channel for new dev role or delete if removed
-
-| | |
-| --------- | --------- |
-| Permission | 4 |
-| Group | STAFF |
-| Aliases | reloaddevroles, refreshdev |
-
-**Usage**
-
-```php
-no help
 ```
 
 
